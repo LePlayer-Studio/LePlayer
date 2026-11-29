@@ -12,12 +12,12 @@
 Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直出 bit-perfect · 全格式 HiFi 解码
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
-![Latest](https://img.shields.io/badge/最新版-v1.7.9-brightgreen)
-![GitHub](https://img.shields.io/badge/GitHub%20社区版-v1.7.9-success)
+![GitHub 社区版](https://img.shields.io/badge/GitHub%20社区版-v1.7.14-success)
+![商店版](https://img.shields.io/badge/商店版-v1.7.15-orange)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-blueviolet)
 ![Rust](https://img.shields.io/badge/Rust-Audio-orange)
 
-[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.9（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728 · [🌐 在线预览](https://leplayer-studio.github.io/LePlayer/) · [使用指南](https://leplayer-studio.github.io/LePlayer/guide.html)
+[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.14（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728 · [🌐 在线预览](https://leplayer-studio.github.io/LePlayer/) · [使用指南](https://leplayer-studio.github.io/LePlayer/guide.html)
 
 **LePlayer 的本地全功能完全免费。如果您觉得它好用，欢迎前往微软商店（¥19）购买官方版，这不仅能获得一键静默更新，也是支持独立开发者继续维护的最大动力。**
 
@@ -29,14 +29,14 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 
 > ## 📢 双渠道分发 / Distribution
 >
-> - **两个渠道，同一个产品**：GitHub 社区版与微软商店版**功能完全一致、全功能无阉割**；但**版本号各自更新**——GitHub 社区版封顶 v1.7.9，微软商店版持续更新（当前在架 v1.7.12，**v1.7.14 已提交认证、审核中**）。
-> - **⬇️ GitHub 社区版（免费）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无试用期、无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载新版。
+> - **两个渠道，两条更新线**：GitHub 社区版**免费使用、功能完整，封顶 v1.7.14**，可长期作为免费版使用；微软商店版继续更新到 **v1.7.15**，并支持静默自动更新与商店签名。两版功能都无锁，差异只在版本新旧与更新方式。
+> - **⬇️ GitHub 社区版（免费，v1.7.14）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
 > - **🛒 微软商店版（¥19 买断）**：支持**静默自动更新**、商店签名认证、一键安装。**如果你觉得 LePlayer 好用，欢迎前往微软商店购买正版——这是对独立开发者最直接的支持。**
 > - **💬 交流群**：QQ 群 **859684728**（小红书主页同名群聊入口同步开放）——反馈问题、提需求、抢先体验新版本。
-> - **📌 版本封顶**：GitHub 社区版与本站公开文档停留在 **v1.7.9**；v1.7.10 及以后仅在微软商店发布。
-> - **🛒 商店更新动态**：当前在架 **v1.7.12**；**v1.7.14（大曲库内存重构 + 曲库查重 + DSD 音量三态）已提交认证，审核中**——通过后商店会自动推送更新，不需要手动下载。
+> - **📌 版本封顶**：GitHub 社区版公开安装包停在 **v1.7.14**；v1.7.15 及以后仅在微软商店发布。
+> - **🛒 商店更新动态**：商店版继续更新到 **v1.7.15**（标签编码修复、艺术家治理、多值曲风 / Focus、专辑来源文件夹）；具体上架时间以商店页为准，通过后商店会自动推送更新。
 >
-> Both channels ship the **identical full feature set with no feature locks**, but their **versions advance independently**. The GitHub community edition is capped at v1.7.9 (free, no trial, manual updates only); the Microsoft Store edition keeps updating (v1.7.12 live, **v1.7.14 submitted for certification**; ¥19 one-time) and adds silent auto-updates plus official certification. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
+> Both channels ship a **full feature set with no feature locks**, but their **versions advance on separate lines**. The GitHub community edition is free and capped at **v1.7.14** (manual updates only); the Microsoft Store edition continues to **v1.7.15** (¥19 one-time) with silent auto-updates and official certification. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
 
 ---
 
@@ -136,16 +136,16 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 > 当前仅发布 **Windows x64** 版本，内置运行时，**无需预装 Java 环境**。
 
-### 🛒 方式一：微软商店（¥19 买断，v1.7.9）
+### 🛒 方式一：微软商店（¥19 买断，v1.7.15；上架时间以商店页为准）
 
 - 在 Microsoft Store 搜索 **「LePlayer」**，或点击 [商店页面](https://apps.microsoft.com/detail/9PDTB5PT4VR7)
 - 买断制，一次购买永久使用，**静默自动更新**，商店签名认证
 - 支持 Windows 10 2004（build 19041）及以上 / Windows 11
 
-### ⬇️ 方式二：GitHub 社区版（免费，v1.7.9，功能与商店版一致）
+### ⬇️ 方式二：GitHub 社区版（免费，v1.7.14，功能完整）
 
-- 下载 [`LePlayer-Setup-1.7.9.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/latest)（约 127 MB）
-- **全功能、无试用期、无功能锁**；不含静默自动更新，「设置 → 检查更新」会引导回到 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases) 下载新版
+- 下载 [`LePlayer-Setup-1.7.14.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/latest)（约 128 MB）
+- **功能完整、无功能锁、无时间限制**；不含静默自动更新，「设置 → 检查更新」会引导回到 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases) 下载新版
 - 历史版本见 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases)
 
 **安装 / Install**
@@ -160,7 +160,16 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 ## 🆕 更新日志 / Changelog
 
-### v1.7.14 — 大曲库内存重构 + 曲库查重 + DSD 音量三态（微软商店版 · 已提交认证，审核中）
+### v1.7.15 — 标签编码修复 + 艺术家治理 + 多值曲风 + 专辑来源文件夹（微软商店版）
+- **标签编码修复**：歌曲页工具条 →「批量工具」→「修复标签编码」，集中列出疑似 GBK/UTF-8 错配的标签；写前看「原值 → 新值」，确认后才写回文件，支持撤销上一批修复；WAV/FLAC 二次读标签失败不再阻断入库
+- **艺术家治理**：批量工具 →「清理重复艺术家」，可合并重复名、拆分组合名（按 `/`、`&`、`feat.`）、忽略孤儿；歌曲与专辑归属同事务更新，别名不占艺术家列表
+- **多值曲风 + 两层分类**：一首歌保存多个曲风，曲风页先列大类再列具体曲风；`Pop Rock`、`华语流行摇滚`、`Symphonic Metal` 不再全落「其他」
+- **Focus 曲风筛选**：Focus 新增曲风区，可与格式、音质、采样率 / 位深、年份、播放状态、收藏、时长、入库天数组合；`Pop` 不会误命中 `Pop Rock`
+- **专辑来源文件夹**：同名专辑按「专辑艺术家 + 专辑名 + 来源文件夹」拆卡，专辑卡 / 详情显示来源；支持「播放此文件夹」与多碟合并开关
+- **音频 / CUE 收口**：PCM→DSD 切歌不再出杂音，DSD 曲尾不越界；48 kHz 去写死；DFF 标签三级兜底；坏 CUE 缺 `INDEX 01` 不再把整轨拆成 0 首
+- **OpenSubsonic / 投送**：远程库浏览与流播放，密码存 Windows 凭据管理器；ASIO ↔ DLNA 自动交接；Signal Path 六段显示实际链路与降级提示
+- 本版仅微软商店更新；GitHub 社区版停在 **v1.7.14**（免费、功能完整）
+### v1.7.14 — 大曲库内存重构 + 曲库查重 + DSD 音量三态（GitHub 社区版免费终版）
 - **30 万首级曲库内存重构**：解析期不再全量驻留歌曲对象、专辑聚合改为流式、增量索引改路径哈希紧凑存储、终态对账改分页 keyset——一次全量重扫的常驻内存 **185 MB → 约 10 MB（-94.6%）**，稳态重扫 **25.0 秒 → 15.9 秒**，首扫峰值 **541 MB → 366 MB**（30 万首合成夹具，非真实 13TB 曲库实测）；无曲库结构变更，**升级不触发全量重扫**
 - **曲库查重（新入口）**：歌曲页工具条 →「查找重复」，按「歌名 + 歌手 + 4 秒时长桶」列疑似重复；**只读报告，不删不合不动文件**，可导出 UTF-8 CSV；1,178 首约 **7 毫秒**出结果（旧实现约 5 秒）
 - **搜索纳入文件路径**：搜索框同时命中文件路径与文件夹名；歌曲页新增随机播放按钮
@@ -170,7 +179,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - **游戏全屏两级判据**：主窗只对**游戏级全屏**让位；取不到进程名、浏览器 F11、桌面 / 开始菜单 / 搜索都不再误藏主窗，Alt+Tab 回来即刻可见
 - **修复批**：首启动选完音乐文件夹即退出的根治（引导不再被异常打断，另加「直接进入」应急入口）；大曲库「发现很多首但曲库 0 首」分片落库修复；艺术家名取色自愈；收件箱右键贴鼠标弹出；MINI 切屏重绘
 - **指纹改手动入口**：不再随扫描自动全库读盘，新增「强制重算全部指纹」；三语（简中 / 繁中 / 英文）各 1,440 key 全部走资源文件
-- 本版仅在微软商店更新，GitHub 社区版安装包仍封顶 **v1.7.9**
+- **本版是 GitHub 社区版的封顶版本**，安装包在 Releases 公开、免费使用；v1.7.15 起仅在微软商店更新
 
 ### v1.7.12 — 播放稳定性补丁版（微软商店版）
 - 桌面歌词冷启动点击小锁子无响应（有限重试）
@@ -319,6 +328,8 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 ## 🗺️ Roadmap
 
+- [x] v1.7.15 — 标签编码修复 · 艺术家治理 · 多值曲风 / Focus · 专辑来源文件夹（商店版）
+- [x] v1.7.14 — 大曲库内存重构 · 曲库查重 · DSD 音量三态（GitHub 社区版免费终版）
 - [x] v1.7.9 — 大曲库内存防爆 · 设置页收口 · 搜索框重写 · 快捷键/滚轮补全 · 双渠道分发
 - [x] v1.7.6 — 看门狗自愈安全版（通道拆分降级 · 线程栈 dump · 安全重启 · 首扫延后）
 - [x] v1.7.5 — 音频共存安全版（共享模式不再真建独占流）
