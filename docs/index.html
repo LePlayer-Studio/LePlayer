@@ -633,12 +633,12 @@ a,a:visited { color:var(--accent); }
 <span>Engine <span class="hi">Ready</span></span>
 </div>
 <div class="right">
-<span>v1.7.9</span>
+<span>v1.7.14</span>
 <span>Win x64</span>
 </div>
 </div>
 
-<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：当前在架 <strong style="color:var(--text);font-weight:400;">v1.7.12</strong>；<strong style="color:var(--text);font-weight:400;">v1.7.14</strong>（大曲库内存重构 + 曲库查重 + DSD 音量三态）<strong style="color:var(--text);font-weight:400;">已提交认证、审核中</strong>，通过后商店自动推送更新。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
+<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版继续更新到 <strong style="color:var(--text);font-weight:400;">v1.7.15</strong>（标签编码修复 + 艺术家治理 + 多值曲风 / Focus + 专辑来源文件夹）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
 
 <div class="hero">
 <img src="img/logo.png" alt="LePlayer">
@@ -741,7 +741,17 @@ a,a:visited { color:var(--accent); }
 <p class="gallery-sub">版本记录</p>
 <div class="section">
 <div class="section">
-<h3><span class="ver">v1.7.14</span> <span class="date">微软商店版 · 已提交认证，审核中（GitHub 社区版封顶 v1.7.9）</span></h3>
+<h3><span class="ver">v1.7.15</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
+<ul>
+<li><strong>标签编码修复</strong>：歌曲页工具条 →「批量工具」→「修复标签编码」，写前看「原值 → 新值」，确认后才写回文件，支持撤销；WAV/FLAC 读标签失败不再阻断入库</li>
+<li><strong>艺术家治理</strong>：「清理重复艺术家」可合并重复名、拆分组合名、忽略孤儿；歌曲与专辑归属同事务更新，别名不占艺术家列表</li>
+<li><strong>多值曲风 + 两层分类</strong>：一首歌保存多个曲风，曲风页先列大类再列具体曲风，复合标签不再全落「其他」</li>
+<li><strong>Focus 曲风筛选</strong>：曲风区可与格式、音质、采样率 / 位深、年份、播放状态、收藏、时长、入库天数组合</li>
+<li><strong>专辑来源文件夹</strong>：同名专辑按来源文件夹拆卡，专辑卡 / 详情显示来源；支持「播放此文件夹」与多碟合并开关</li>
+<li><strong>音频 / CUE 收口</strong>：PCM→DSD 切歌不再出杂音，DSD 曲尾不越界，坏 CUE 不再把整轨拆成 0 首</li>
+<li><strong>OpenSubsonic / 投送</strong>：远程库浏览与流播放，密码存 Windows 凭据管理器；ASIO ↔ DLNA 自动交接；Signal Path 六段</li>
+</ul>
+<h3><span class="ver">v1.7.14</span> <span class="date">GitHub 社区版免费终版 · 功能完整</span></h3>
 <ul>
 <li><strong>30 万首级曲库内存重构</strong>：一次全量重扫常驻内存 185 MB → 约 10 MB（-94.6%），稳态重扫 25.0 秒 → 15.9 秒；浏览 / 搜索 / 随机播放保持毫秒级（合成夹具，非真实巨型库实测）；升级不触发全量重扫</li>
 <li><strong>曲库查重</strong>：歌曲页工具条「查找重复」，按歌名 + 歌手 + 4 秒时长桶列疑似重复；<strong>只读报告</strong>、可导出 CSV；1,178 首约 7 毫秒出结果（旧实现约 5 秒）</li>
@@ -762,7 +772,7 @@ a,a:visited { color:var(--accent); }
 <li>播放进度假死不再误判卡死，stop 重载不再制造卡顿</li>
 </ul>
 </div>
-<h3><span class="ver">v1.7.9</span> <span class="date">当前版本 · 大曲库内存防爆 + 设置页收口版</span></h3>
+<h3><span class="ver">v1.7.9</span> <span class="date">历史版本 · 大曲库内存防爆 + 设置页收口版</span></h3>
 <ul>
 <li><strong>大曲库内存防爆清理</strong>：查重 / 孤儿清理 / 文件夹删除 / 封面重建 / 曲风批量编辑全部改为数据库分批（keyset 游标）处理，15 万首级曲库批量操作不再全库进内存，主代码 0 处全量拉取</li>
 <li><strong>双渠道分发上线</strong>：GitHub 恢复发布社区完整版（与商店版同版本同功能，免费、无试用期、无功能锁；区别仅更新方式）</li>
@@ -892,20 +902,20 @@ a,a:visited { color:var(--accent); }
 
 <div class="download">
 <h2 style="margin:0 0 6px;">获取 LePlayer</h2>
-<p class="gallery-sub" style="margin-bottom:28px;">双渠道 · 同一版本 · 全功能无阉割</p>
+<p class="gallery-sub" style="margin-bottom:28px;">双渠道 · 两条更新线 · 功能无锁</p>
 <div class="dl-cards">
 <a class="dl-card primary" href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">
 <span class="dl-badge">推荐</span>
-<h4>微软商店版 · ¥19 买断</h4>
+<h4>微软商店版 · v1.7.15 · ¥19 买断</h4>
 <p>静默自动更新 · 商店签名认证 · 一键安装</p>
 </a>
 <a class="dl-card" href="https://github.com/LePlayer-Studio/LePlayer/releases/latest">
 <span class="dl-badge free">免费</span>
-<h4>GitHub 社区版</h4>
-<p>全功能 · 无试用期 · 无功能锁 · 手动更新</p>
+<h4>GitHub 社区版 · v1.7.14</h4>
+<p>v1.7.14 · 免费使用 · 功能完整 · 手动更新</p>
 </a>
 </div>
-<p class="meta" style="margin-top:26px;">LePlayer 的本地全功能完全免费。如果您觉得它好用，欢迎前往微软商店（¥19）购买官方版，这不仅能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
+<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版继续更新到 v1.7.15。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
 <p class="meta"><a href="guide.html">详细使用指南</a> · 💬 交流群 QQ 859684728 · Windows x64 · 内置运行时 · 无需预装 Java</p>
 </div>
 
