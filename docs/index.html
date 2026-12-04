@@ -633,12 +633,12 @@ a,a:visited { color:var(--accent); }
 <span>Engine <span class="hi">Ready</span></span>
 </div>
 <div class="right">
-<span>v1.7.14</span>
+<span>v1.7.16</span>
 <span>Win x64</span>
 </div>
 </div>
 
-<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版继续更新到 <strong style="color:var(--text);font-weight:400;">v1.7.15</strong>（标签编码修复 + 艺术家治理 + 多值曲风 / Focus + 专辑来源文件夹）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
+<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版更新到 <strong style="color:var(--text);font-weight:400;">v1.7.16</strong>（DSD 起播杂音修复 + ASIO 采样率自动降级 + WebP 封面 + 队列 / 歌单拖拽换序 + 大库列表降抖）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
 
 <div class="hero">
 <img src="img/logo.png" alt="LePlayer">
@@ -741,6 +741,14 @@ a,a:visited { color:var(--accent); }
 <p class="gallery-sub">版本记录</p>
 <div class="section">
 <div class="section">
+<h3><span class="ver">v1.7.16</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
+<ul>
+<li><strong>DSD 起播「滋」一声修复</strong>：低采样率 PCM（如 48k）直接切 DSD 时，ASIO 起流前先垫 120 ms 合法 DoP 静音帧（0x05/0xFA 交替 + 0x69 载荷），首个回调不再欠载（<code>zeroCB</code> 1 → 0）；DSD 曲目之间复用流不受影响</li>
+<li><strong>ASIO 采样率不兼容</strong>：DAC 驱动拒绝设率时不再硬送数（旧版表现为进度条变速、音高偏移、反复欠载），自动降级同设备 WASAPI 续播并提示，可一键回设置页自选接口</li>
+<li><strong>曲风统计对齐</strong>：同名虚拟组合并后详情取并集，艺术家计数按名集去重，不再漏歌</li>
+<li><strong>封面链路</strong>：边车图 / 自定义 / 内嵌图全支持 WebP；自定义封面不会被「重建全部专辑封面」冲掉；超大图降采样、GIF 只取首帧</li>
+<li><strong>交互收口</strong>：队列 / 歌单 / 曲风区块可拖手柄换序；32 处裸 <code>AlertDialog</code> 收编统一弹窗壳；桌面歌词亮背景可读性提升；大库扫描期列表刷新节流</li>
+</ul>
 <h3><span class="ver">v1.7.15</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
 <ul>
 <li><strong>标签编码修复</strong>：歌曲页工具条 →「批量工具」→「修复标签编码」，写前看「原值 → 新值」，确认后才写回文件，支持撤销；WAV/FLAC 读标签失败不再阻断入库</li>
@@ -906,7 +914,7 @@ a,a:visited { color:var(--accent); }
 <div class="dl-cards">
 <a class="dl-card primary" href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">
 <span class="dl-badge">推荐</span>
-<h4>微软商店版 · v1.7.15 · ¥19 买断</h4>
+<h4>微软商店版 · v1.7.16 · ¥19 买断</h4>
 <p>静默自动更新 · 商店签名认证 · 一键安装</p>
 </a>
 <a class="dl-card" href="https://github.com/LePlayer-Studio/LePlayer/releases/latest">
@@ -915,7 +923,7 @@ a,a:visited { color:var(--accent); }
 <p>v1.7.14 · 免费使用 · 功能完整 · 手动更新</p>
 </a>
 </div>
-<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版继续更新到 v1.7.15。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
+<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.16。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
 <p class="meta"><a href="guide.html">详细使用指南</a> · 💬 交流群 QQ 859684728 · Windows x64 · 内置运行时 · 无需预装 Java</p>
 </div>
 
