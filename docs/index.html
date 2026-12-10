@@ -633,12 +633,12 @@ a,a:visited { color:var(--accent); }
 <span>Engine <span class="hi">Ready</span></span>
 </div>
 <div class="right">
-<span>v1.7.16</span>
+<span>v1.7.19</span>
 <span>Win x64</span>
 </div>
 </div>
 
-<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版更新到 <strong style="color:var(--text);font-weight:400;">v1.7.16</strong>（DSD 起播杂音修复 + ASIO 采样率自动降级 + WebP 封面 + 队列 / 歌单拖拽换序 + 大库列表降抖）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
+<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版更新到 <strong style="color:var(--text);font-weight:400;">v1.7.19</strong>（曲目过渡三档 · 播放进度不再假跳 · 封面方形 / 圆形 · 单击播放可开关 · 检查更新直读商店版本 · 安装图标满幅）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
 
 <div class="hero">
 <img src="img/logo.png" alt="LePlayer">
@@ -741,6 +741,32 @@ a,a:visited { color:var(--accent); }
 <p class="gallery-sub">版本记录</p>
 <div class="section">
 <div class="section">
+<h3><span class="ver">v1.7.19</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
+<ul>
+<li><strong>曲目过渡三档</strong>：「无缝播放」「交叉淡入淡出」原是两个独立开关，可同时为开（界面都显示启用，实际只有淡出生效）。现合并成单一下拉 <strong>无缝 / 交叉淡入淡出 / 关闭</strong>，互斥无歧义；旧配置按升级前实际听感自动落成「交叉淡入淡出」</li>
+<li><strong>进度不再假跳</strong>：Pull / Push / seek / 起播 / 换端点 / 零接缝交接统一走同一个内容时钟，UI 进度按倍速外推、600ms 封顶，曲尾不再提前写终点</li>
+<li><strong>封面方形 / 圆形</strong>：方形不转、圆形继续转；播放页与沉浸页可用大方形完整展示专辑图；封面可铺满专辑卡，指针互动强度可调小或关闭</li>
+<li><strong>单击播放可开关</strong>：默认保留双击，设置里可切单击即播；歌曲页 / 专辑详情 / 首页行内与右键播放统一按当前列表建队列</li>
+<li><strong>检查更新直读商店</strong>：商店版不再读封顶 v1.7.14 的 GitHub，改读微软商店在售版本，有新版提示并一键跳「下载和更新」</li>
+<li><strong>安装体验</strong>：MSIX 安装后桌面生成快捷方式；安装对话框图标改为满幅素材，不再「绿方块浮在系统蓝底上」</li>
+<li>年代筛选补到 2090s；入库数据体检（非法日期、越界 CUE、批量标签回滚）；30 万首首扫堆峰值 824 MB、0 错误</li>
+</ul>
+<h3><span class="ver">v1.7.18</span> <span class="date">微软商店版 · 卡顿、焦点与封面冷启动专项</span></h3>
+<ul>
+<li><strong>性能</strong>：移除打包运行时的 C1 限制，恢复 JVM C2 完整优化</li>
+<li><strong>扫描不抢盘</strong>：自动扫描默认 / 最小间隔统一 30 分钟，播放期间整轮跳过；零变化轮次直接短路，不再逐专辑 / 艺术家查库</li>
+<li><strong>封面冷启动</strong>：列表与网格小图落盘缓存（<code>covers_thumb</code>），第二次冷启动直接读本地小图；加载期回到小黑胶 + 180ms 淡入</li>
+<li><strong>输入与焦点</strong>：空格播放 / 暂停 250ms 防连发；输入框焦点或输入法选词态下快捷键让行；迷你窗显示边沿不再抢前台</li>
+</ul>
+<h3><span class="ver">v1.7.17</span> <span class="date">微软商店版 · 零接缝切歌 + 投送镜像 + 统计 2.0</span></h3>
+<ul>
+<li><strong>零接缝切歌</strong>：四级交接（整段重载 → 复用解码器 → 保留输出流续装 → 解码线程内直接换下一首），前提条件由策略纯函数收口</li>
+<li><strong>投送显示镜像</strong>：投送期主播放页 / 底栏 / 迷你窗 / 桌面歌词 / 托盘跟随电视真实曲目与进度，断开即回退；控制交远端，不双出声</li>
+<li><strong>设备兼容</strong>：设备画像持久化、SSDP 四路发现、直通 → MP3 → LPCM 阶梯降级、音量范围映射；新增局域网曲库共享（默认关闭）</li>
+<li><strong>听歌统计 2.0</strong>：完整听完率口径、12 个月视图、7×24 热力图、曲风环图、Top10 翻页与高光时刻</li>
+<li><strong>DSD 听感</strong>：复用流复位重调制与 DoP 相位，192kHz 切 DSD 的「滋」声、PCM→DSD 残留声、连切轻响一并收口</li>
+<li><strong>界面</strong>：全窗只留一张封面模糊底，底栏与搜索框同浓度接续，切歌背景交叉淡入不再闪回</li>
+</ul>
 <h3><span class="ver">v1.7.16</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
 <ul>
 <li><strong>DSD 起播「滋」一声修复</strong>：低采样率 PCM（如 48k）直接切 DSD 时，ASIO 起流前先垫 120 ms 合法 DoP 静音帧（0x05/0xFA 交替 + 0x69 载荷），首个回调不再欠载（<code>zeroCB</code> 1 → 0）；DSD 曲目之间复用流不受影响</li>
@@ -914,7 +940,7 @@ a,a:visited { color:var(--accent); }
 <div class="dl-cards">
 <a class="dl-card primary" href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">
 <span class="dl-badge">推荐</span>
-<h4>微软商店版 · v1.7.16 · ¥19 买断</h4>
+<h4>微软商店版 · v1.7.19 · ¥19 买断</h4>
 <p>静默自动更新 · 商店签名认证 · 一键安装</p>
 </a>
 <a class="dl-card" href="https://github.com/LePlayer-Studio/LePlayer/releases/latest">
@@ -923,7 +949,7 @@ a,a:visited { color:var(--accent); }
 <p>v1.7.14 · 免费使用 · 功能完整 · 手动更新</p>
 </a>
 </div>
-<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.16。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
+<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.19。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
 <p class="meta"><a href="guide.html">详细使用指南</a> · 💬 交流群 QQ 859684728 · Windows x64 · 内置运行时 · 无需预装 Java</p>
 </div>
 
