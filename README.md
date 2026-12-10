@@ -13,7 +13,7 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
 ![GitHub 社区版](https://img.shields.io/badge/GitHub%20社区版-v1.7.14-success)
-![商店版](https://img.shields.io/badge/商店版-v1.7.19-orange)
+![商店版](https://img.shields.io/badge/商店版-v1.7.20-orange)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-blueviolet)
 ![Rust](https://img.shields.io/badge/Rust-Audio-orange)
 
@@ -29,14 +29,14 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 
 > ## 📢 双渠道分发 / Distribution
 >
-> - **两个渠道，两条更新线**：GitHub 社区版**免费使用、功能完整，封顶 v1.7.14**，可长期作为免费版使用；微软商店版继续更新到 **v1.7.19**，并支持静默自动更新与商店签名。两版功能都无锁，差异只在版本新旧与更新方式。
+> - **两个渠道，两条更新线**：GitHub 社区版**免费使用、功能完整，封顶 v1.7.14**，可长期作为免费版使用；微软商店版继续更新到 **v1.7.20**，并支持静默自动更新与商店签名。两版功能都无锁，差异只在版本新旧与更新方式。
 > - **⬇️ GitHub 社区版（免费，v1.7.14）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
 > - **🛒 微软商店版（¥19 买断）**：支持**静默自动更新**、商店签名认证、一键安装。**如果你觉得 LePlayer 好用，欢迎前往微软商店购买正版——这是对独立开发者最直接的支持。**
 > - **💬 交流群**：QQ 群 **859684728**（小红书主页同名群聊入口同步开放）——反馈问题、提需求、抢先体验新版本。
 > - **📌 版本封顶**：GitHub 社区版公开安装包停在 **v1.7.14**；v1.7.15 起以微软商店为主要发布渠道（1.7.19 另有社区 EXE 包，走爱发电渠道分发，内含赞赏与鸣谢）。
-> - **🛒 商店更新动态**：商店版更新到 **v1.7.19**（曲目过渡合并为无缝 / 交叉淡入淡出 / 关闭三档、播放进度不再假跳、封面方形 / 圆形双样式、单击播放可开关、「检查更新」直读商店在售版本、安装图标满幅）；具体上架时间以商店页为准，通过后商店会自动推送更新。
+> - **🛒 商店更新动态**：1.7.19 已过审在售；商店版 **v1.7.20** 已出包（野生坏文件容错：尾部静音平滑收尾、中段坏帧跳 1 秒续读、同位置反复卡死自动熔断切歌、曲尾判定不再看标签时长、时长修正让进度条收满）；提交后商店自动推送。
 >
-> Both channels ship a **full feature set with no feature locks**, but their **versions advance on separate lines**. The GitHub community edition is free and capped at **v1.7.14** (manual updates only); the Microsoft Store edition continues to **v1.7.19** (¥19 one-time) with silent auto-updates and official certification. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
+> Both channels ship a **full feature set with no feature locks**, but their **versions advance on separate lines**. The GitHub community edition is free and capped at **v1.7.14** (manual updates only); the Microsoft Store edition continues to **v1.7.20** (¥19 one-time) with silent auto-updates and official certification. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
 
 ---
 
@@ -136,7 +136,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 > 当前仅发布 **Windows x64** 版本，内置运行时，**无需预装 Java 环境**。
 
-### 🛒 方式一：微软商店（¥19 买断，v1.7.19；上架时间以商店页为准）
+### 🛒 方式一：微软商店（¥19 买断，v1.7.20；上架时间以商店页为准）
 
 - 在 Microsoft Store 搜索 **「LePlayer」**，或点击 [商店页面](https://apps.microsoft.com/detail/9PDTB5PT4VR7)
 - 买断制，一次购买永久使用，**静默自动更新**，商店签名认证
@@ -159,6 +159,14 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 > **渠道差异**：商店版（MSIX）数据目录由系统管理，不支持自定义路径；GitHub 版（NSIS）可自选安装与缓存目录。两版数据目录各自独立，切换渠道后需重新添加一次音乐文件夹（音频文件本身不受影响）。
 
 ## 🆕 更新日志 / Changelog
+
+### v1.7.20 — 野生坏文件容错（微软商店版）
+- **尾部静音平滑收尾**：解码到曲尾遇到不可恢复的坏帧、且剩余时长在 5 秒内时，引擎不再报错重载，改用静音数据填满剩余缓冲，让这首歌自然播完再顺滑切下一首——用户只会觉得「最后几秒没声音」，不会看到卡一下再突然跳曲
+- **中段坏帧跳读**：曲中遇到坏帧不直接判死，向后跳 1 秒继续解；连续跳满 5 次才算文件不可用，立即熔断切歌，并给一条非阻塞提示「该文件部分损坏，已跳过」
+- **同位置反复卡死熔断**：同一首歌在同一位置第二次撞墙就直接切歌，不再无限「停一下、重载、再撞」，修掉单曲卡死循环占满一整天的情况
+- **曲尾判定去标签依赖**：原来要求播放位置进到「标签时长 − 3 秒」窗口才算播完，标签比实际长时永远进不去（典型差 43ms），表现为声音停住、进度条不动、也不切歌。现改为「解码到 EOF 后位置不再增长」即判完成，不再被标签时长卡住
+- **时长按实测修正**：实际解出来的长度比标签短时，曲尾按物理时长回写总时长，进度条走满再切歌，不再停在 95% 突然跳下一首
+- 本版商店版 **v1.7.20**（1.7.19 已过审在售）；GitHub 社区版仍停在 **v1.7.14**（免费、功能完整）
 
 ### v1.7.19 — 曲目过渡三档 + 播放时钟收口 + 封面样式与安装图标（微软商店版）
 - **曲目过渡三档**：原来「无缝播放」「交叉淡入淡出」是两个独立开关，可以同时打开（界面两个都显示已启用，实际只有淡出生效）。现合并成单一下拉：**无缝播放 / 交叉淡入淡出 / 关闭**，互斥无歧义；升级前两个都开的配置自动落成「交叉淡入淡出」，与原来实际听到的一致

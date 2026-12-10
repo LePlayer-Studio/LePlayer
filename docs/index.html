@@ -633,12 +633,12 @@ a,a:visited { color:var(--accent); }
 <span>Engine <span class="hi">Ready</span></span>
 </div>
 <div class="right">
-<span>v1.7.19</span>
+<span>v1.7.20</span>
 <span>Win x64</span>
 </div>
 </div>
 
-<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：商店版更新到 <strong style="color:var(--text);font-weight:400;">v1.7.19</strong>（曲目过渡三档 · 播放进度不再假跳 · 封面方形 / 圆形 · 单击播放可开关 · 检查更新直读商店版本 · 安装图标满幅）；具体上架时间以商店页为准。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
+<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：1.7.19 已过审在售；<strong style="color:var(--text);font-weight:400;">v1.7.20</strong> 已出包（野生坏文件容错 · 尾部静音平滑收尾 · 中段坏帧跳 1 秒续读 · 同位置反复卡死自动熔断切歌 · 曲尾判定不再看标签时长）；提交后商店自动推送。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
 
 <div class="hero">
 <img src="img/logo.png" alt="LePlayer">
@@ -741,7 +741,14 @@ a,a:visited { color:var(--accent); }
 <p class="gallery-sub">版本记录</p>
 <div class="section">
 <div class="section">
-<h3><span class="ver">v1.7.19</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
+<h3><span class="ver">v1.7.20</span> <span class="date">微软商店版 · 野生坏文件容错</span></h3>
+<ul>
+<li><strong>尾部静音平滑收尾</strong>：文件末尾帧损坏且剩余不到 5 秒时，不再报错重载，改用静音补齐余量，让这首歌自然播完再顺滑切下一首；听感只是「最后几秒没声音」</li>
+<li><strong>中段坏帧跳跃</strong>：曲中坏帧先向后跳 1 秒续读，连续跳满 5 次才判文件不可用，自动切下一首并提示一次「该文件部分损坏，已跳过」</li>
+<li><strong>坏文件熔断</strong>：同一首歌同一位置（±50ms）反复卡死时不再无限原位重载，第二次即判该处音源损坏并直接切歌</li>
+<li><strong>曲尾判定不再看标签时长</strong>：完成判定改为「EOF 之后位置不再前进」，不再要求进入曲尾 3 秒内</li>
+<li><strong>标签时长降级为参考值</strong>：物理时长明显短于标签时，切歌前先把 UI 总时长改成真实时长，进度条绝不停在 95% 突然切歌</li>
+</ul><h3><span class="ver">v1.7.19</span> <span class="date">微软商店版 · 商店包已出，上架时间以商店页为准</span></h3>
 <ul>
 <li><strong>曲目过渡三档</strong>：「无缝播放」「交叉淡入淡出」原是两个独立开关，可同时为开（界面都显示启用，实际只有淡出生效）。现合并成单一下拉 <strong>无缝 / 交叉淡入淡出 / 关闭</strong>，互斥无歧义；旧配置按升级前实际听感自动落成「交叉淡入淡出」</li>
 <li><strong>进度不再假跳</strong>：Pull / Push / seek / 起播 / 换端点 / 零接缝交接统一走同一个内容时钟，UI 进度按倍速外推、600ms 封顶，曲尾不再提前写终点</li>
@@ -940,7 +947,7 @@ a,a:visited { color:var(--accent); }
 <div class="dl-cards">
 <a class="dl-card primary" href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">
 <span class="dl-badge">推荐</span>
-<h4>微软商店版 · v1.7.19 · ¥19 买断</h4>
+<h4>微软商店版 · v1.7.20 · ¥19 买断</h4>
 <p>静默自动更新 · 商店签名认证 · 一键安装</p>
 </a>
 <a class="dl-card" href="https://github.com/LePlayer-Studio/LePlayer/releases/latest">
@@ -949,7 +956,7 @@ a,a:visited { color:var(--accent); }
 <p>v1.7.14 · 免费使用 · 功能完整 · 手动更新</p>
 </a>
 </div>
-<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.19。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
+<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.20。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
 <p class="meta"><a href="guide.html">详细使用指南</a> · 💬 交流群 QQ 859684728 · Windows x64 · 内置运行时 · 无需预装 Java</p>
 </div>
 
