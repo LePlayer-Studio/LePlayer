@@ -633,12 +633,12 @@ a,a:visited { color:var(--accent); }
 <span>Engine <span class="hi">Ready</span></span>
 </div>
 <div class="right">
-<span>v1.7.20</span>
+<span>v1.7.30</span>
 <span>Win x64</span>
 </div>
 </div>
 
-<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：1.7.19 已过审在售；<strong style="color:var(--text);font-weight:400;">v1.7.20</strong> 已出包（野生坏文件容错 · 尾部静音平滑收尾 · 中段坏帧跳 1 秒续读 · 同位置反复卡死自动熔断切歌 · 曲尾判定不再看标签时长）；提交后商店自动推送。GitHub 社区版免费使用至 <strong style="color:var(--text);font-weight:400;">v1.7.14</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
+<div style="max-width:860px;margin:20px auto 0;padding:12px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:.82rem;color:var(--text-dim);line-height:1.6;">🛒 <strong style="color:var(--accent);font-weight:400;">商店更新动态</strong>：<strong style="color:var(--text);font-weight:400;">1.7.29</strong> 已过审在售；<strong style="color:var(--text);font-weight:400;">v1.7.30</strong> 已出最终包（查重清理不再复活 · 查重「忽略此组」· 语种建议批量多选 · 应用内一键商店更新 · 持久化守卫），WACK 补跑后提交，过审由商店自动推送。GitHub 社区版免费版为 <strong style="color:var(--text);font-weight:400;">v1.7.27</strong>。<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7" style="color:var(--accent);text-decoration:none;">微软商店 →</a></div>
 
 <div class="hero">
 <img src="img/logo.png" alt="LePlayer">
@@ -741,7 +741,43 @@ a,a:visited { color:var(--accent); }
 <p class="gallery-sub">版本记录</p>
 <div class="section">
 <div class="section">
-<h3><span class="ver">v1.7.20</span> <span class="date">微软商店版 · 野生坏文件容错</span></h3>
+<h3><span class="ver">v1.7.30</span> <span class="date">微软商店版 · 查重复活根治 + 批量多选 + 一键商店更新</span></h3>
+<ul>
+<li><strong>清理过的重复不再复活</strong>：一键清理从「只删库记录」改为<strong>封禁隔离</strong>——行级封禁标记随行保留，升级与重扫的 upsert 不覆盖，重复检测 SQL 直接过滤封禁行；同时把 <code>ignored_files</code> 内容哈希忽略表接进扫描管线（路径级闸门 + 哈希兜底 + 解封清名单），文件改名或移动也拦得住</li>
+<li><strong>查重「忽略此组」</strong>：看过并决定保留的重复（Live / Remix 各留一份），组指纹（归一化歌名 + 歌手 + 成员路径 SHA-256）持久化；组内容不变不再提醒，成员变化自动重新提示，摘要行显示已忽略组数并可一键恢复</li>
+<li><strong>语种归类建议批量多选</strong>：Ctrl 点选切换、Shift 区间选（跨置信度分节同样成立）、全选与清空，几百组建议不再逐组点击</li>
+<li><strong>应用内一键商店更新</strong>：新增 <code>update_bridge.dll</code>（Rust StoreContext 桥），商店版检测到新版本时主按钮变「立即更新」，点后由微软商店后台下载安装；社区 EXE 非打包进程自动降级回原有落点</li>
+<li><strong>持久化守卫门禁</strong>：<code>PersistenceGuardTest</code> 钉住「加字段忘接 DataStore」「清理又走删记录」「忽略名单成死代码」三类回退；设置页补「卸载不会删除音乐文件、曲库记录与设置」三语种提示</li>
+<li>验证：<code>desktopTest</code> 1936/0/3（305 套件）、<code>scanFixture</code> 73/0/5、gate 十段全绿；MSIX 158,351,042 B</li>
+</ul><h3><span class="ver">v1.7.29</span> <span class="date">微软商店版 · 曲风引擎合规换代，只出候选不写曲风</span></h3>
+<ul>
+<li><strong>引擎合规换代</strong>：YAMNet 4 类换成 <strong>S-SONDO（MIT 许可，2.97M 参数，GTZAN 10 类）</strong>，32kHz log-mel 在 Rust 侧计算；旧 4 类读头与权重从包里删除，加载时校验类数 ≥ 8 且 <code>input_dim == 960</code>，退化模型连加载都过不去</li>
+<li><strong>只出候选、不改你的标签</strong>：19 首真实曲库体检 top-1 仅 26%，本版不承诺自动分曲风——候选只进建议，写不写由你决定；写源保护集合 <code>USER || local_sono</code>，重扫与在线补全都不覆盖</li>
+<li><strong>曲风页收口</strong>：砍掉 <code>minMembers</code> 门槛，电子 / 爵士蓝调 / 古典恢复入口；<code>URBAN</code> 拆成 <code>HIPHOP</code> + <code>RNB</code>，老排序配置就地幂等展开</li>
+<li><strong>商业版零 NC 模型入口</strong>：<code>model_packs.json</code> 改为空集，设置页该分组只显示空态，守卫测试钉住</li>
+</ul><h3><span class="ver">v1.7.28</span> <span class="date">微软商店版 · 字段级数据主权 + 曲风定义与溯源</span></h3>
+<ul>
+<li><strong>字段级 <code>field_provenance</code></strong>：改过一次歌名不再锁死整首歌的年份与专辑艺术家——所有权按字段记，优先级 USER &gt; NETWORK &gt; SCAN &gt; PLAY，低优先级永远覆盖不了高优先级；八条删歌路径同步清孤儿，<code>editedByUser</code> 降级为审计标记且只升不降</li>
+<li><strong>曲风策展层</strong>：25 条曲风定义随界面语言显示（中文界面读中文、英文界面读英文），卡片可溯源到定义来源</li>
+<li><strong>离线可选模型下载通道</strong>：需要下载权重的模型改为按需下载，商业版默认不预置</li>
+</ul><h3><span class="ver">v1.7.27</span> <span class="date">微软商店版 · True Bit-perfect 补完 + 撤销栈 + 一键体检</span></h3>
+<ul>
+<li><strong>直通彻底零衰减</strong>：废除「一上车就乘 0.8」的统一余量，直通路径 0ms 淡入、样本与文件逐位相同；余量只留在「共享 + 发生重采样 + 非整数直出」这一处物理必要场景</li>
+<li><strong>独占音量推得到 100%</strong>：改读 native 真实模式，不再用会与降级脱节的缓存布尔判整数直出</li>
+<li><strong>独占事件驱动 + MMCSS</strong>：<code>hnsPeriodicity</code> 必须等于 <code>hnsBufferDuration</code>，事件驱动全档失败自动回退 push 模型，绝不静默失声</li>
+<li><strong>全局撤销 / 一键体检 / 导出中心</strong>：批量标签、单曲标签、文件整理统一入撤销栈（Ctrl+Z）；体检报告打包脱敏日志，只抹身份保留媒体路径；导出统一落「文档\\LePlayer\\导出」</li>
+<li><strong>播放态世代守卫与显示自愈</strong>：切歌瞬态不再顶掉用户刚选的曲；锁屏 / 远程桌面 / 缩放变化自动重绘；「打开位置」改走 shell32，MSIX 容器内不再起异常 explorer 实例</li>
+<li><strong>空闲节能与路径自愈</strong>：闲置可调 5–3600 秒降到 0 帧；换盘符 / 移动曲库按段边界单事务重映射，播放记录与收藏零丢失</li>
+</ul><h3><span class="ver">v1.7.21</span> <span class="date">微软商店版 · True Bit-perfect 与真·交叉淡入</span></h3>
+<ul>
+<li><strong>夺回位精确</strong>：PULL 通路里「一上车就乘 0.8」的统一衰减废除。只有软件音量 &lt; 100% 或本曲走过重采样时才做增益；「无重采样 + 音量 100% + 整数输出（独占 / ASIO）」时源数据一个 bit 都不改直通进声卡——不乘系数、不软限幅（旧版独占与 ASIO 也照乘，等于整体低了 1.94dB）</li>
+<li><strong>直通曲 0ms 淡入</strong>：直通模式下 180ms 余弦淡入改为 1 样本阶跃，首帧完整；软件音量模式仍保留短淡入防爆音</li>
+<li><strong>真·双流交叉淡入</strong>：原来的「交叉」是旧歌降到静音再起新歌（设 5 秒就白等 5 秒无声）。现在两首 PCM 同时解、逐样本等功率加权叠加后统一送声卡，中间没有静音段，交叉开始即切元数据</li>
+<li><strong>无锁音频环</strong>：读写不再抢同一把 ReentrantLock，改原子读写指针的单生产单消费结构，回调全程无锁无阻塞无分配</li>
+<li><strong>回调里不再写盘</strong>：每秒水位日志移出音频回调到独立监控线程；i16 回退路径的逐样本加锁提到循环外</li>
+<li><strong>独占更实时</strong>：WASAPI 独占由 sleep(2ms) 轮询改为事件驱动（EVENTCALLBACK）＋ MMCSS「Pro Audio」；整数写出改四舍五入钳位，不再截断抹低位</li>
+<li><strong>验收</strong>：逐比特守卫测试（直通后 to_bits 完全相等）＋ 无锁环 40 万样本双线程校验 ＋ 11 条源码红线；全量 1552 例 0 失败（3 跳过）</li>
+</ul><h3><span class="ver">v1.7.20</span> <span class="date">微软商店版 · 野生坏文件容错</span></h3>
 <ul>
 <li><strong>尾部静音平滑收尾</strong>：文件末尾帧损坏且剩余不到 5 秒时，不再报错重载，改用静音补齐余量，让这首歌自然播完再顺滑切下一首；听感只是「最后几秒没声音」</li>
 <li><strong>中段坏帧跳跃</strong>：曲中坏帧先向后跳 1 秒续读，连续跳满 5 次才判文件不可用，自动切下一首并提示一次「该文件部分损坏，已跳过」</li>
@@ -792,7 +828,7 @@ a,a:visited { color:var(--accent); }
 <li><strong>音频 / CUE 收口</strong>：PCM→DSD 切歌不再出杂音，DSD 曲尾不越界，坏 CUE 不再把整轨拆成 0 首</li>
 <li><strong>OpenSubsonic / 投送</strong>：远程库浏览与流播放，密码存 Windows 凭据管理器；ASIO ↔ DLNA 自动交接；Signal Path 六段</li>
 </ul>
-<h3><span class="ver">v1.7.14</span> <span class="date">GitHub 社区版免费终版 · 功能完整</span></h3>
+<h3><span class="ver">v1.7.14</span> <span class="date">当时的 GitHub 社区版封顶版本 · 功能完整（后由 v1.7.27 接续）</span></h3>
 <ul>
 <li><strong>30 万首级曲库内存重构</strong>：一次全量重扫常驻内存 185 MB → 约 10 MB（-94.6%），稳态重扫 25.0 秒 → 15.9 秒；浏览 / 搜索 / 随机播放保持毫秒级（合成夹具，非真实巨型库实测）；升级不触发全量重扫</li>
 <li><strong>曲库查重</strong>：歌曲页工具条「查找重复」，按歌名 + 歌手 + 4 秒时长桶列疑似重复；<strong>只读报告</strong>、可导出 CSV；1,178 首约 7 毫秒出结果（旧实现约 5 秒）</li>
@@ -947,16 +983,16 @@ a,a:visited { color:var(--accent); }
 <div class="dl-cards">
 <a class="dl-card primary" href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">
 <span class="dl-badge">推荐</span>
-<h4>微软商店版 · v1.7.20 · ¥19 买断</h4>
+<h4>微软商店版 · v1.7.30 · ¥19 买断</h4>
 <p>静默自动更新 · 商店签名认证 · 一键安装</p>
 </a>
 <a class="dl-card" href="https://github.com/LePlayer-Studio/LePlayer/releases/latest">
 <span class="dl-badge free">免费</span>
-<h4>GitHub 社区版 · v1.7.14</h4>
-<p>v1.7.14 · 免费使用 · 功能完整 · 手动更新</p>
+<h4>GitHub 社区版 · v1.7.27</h4>
+<p>v1.7.27 · 免费使用 · 功能完整 · 手动更新</p>
 </a>
 </div>
-<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.14 免费使用、功能完整；商店版更新到 v1.7.20。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
+<p class="meta" style="margin-top:26px;">GitHub 社区版 v1.7.27 免费使用、功能完整；商店版更新到 v1.7.30。如果您觉得 LePlayer 好用，欢迎前往微软商店（¥19）购买官方版，这既能获得一键静默更新，也是支持独立开发者继续维护的最大动力。</p>
 <p class="meta"><a href="guide.html">详细使用指南</a> · 💬 交流群 QQ 859684728 · Windows x64 · 内置运行时 · 无需预装 Java</p>
 </div>
 

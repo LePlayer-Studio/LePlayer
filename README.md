@@ -12,12 +12,12 @@
 Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直出 bit-perfect · 全格式 HiFi 解码
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)
-![GitHub 社区版](https://img.shields.io/badge/GitHub%20社区版-v1.7.14-success)
-![商店版](https://img.shields.io/badge/商店版-v1.7.20-orange)
+![GitHub 社区版](https://img.shields.io/badge/GitHub%20社区版-v1.7.27-success)
+![商店版](https://img.shields.io/badge/商店版-v1.7.30-orange)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-blueviolet)
 ![Rust](https://img.shields.io/badge/Rust-Audio-orange)
 
-[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.14（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728 · [🌐 在线预览](https://leplayer-studio.github.io/LePlayer/) · [使用指南](https://leplayer-studio.github.io/LePlayer/guide.html)
+[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.27（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728 · [🌐 在线预览](https://leplayer-studio.github.io/LePlayer/) · [使用指南](https://leplayer-studio.github.io/LePlayer/guide.html)
 
 **LePlayer 的本地全功能完全免费。如果您觉得它好用，欢迎前往微软商店（¥19）购买官方版，这不仅能获得一键静默更新，也是支持独立开发者继续维护的最大动力。**
 
@@ -29,14 +29,17 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 
 > ## 📢 双渠道分发 / Distribution
 >
-> - **两个渠道，两条更新线**：GitHub 社区版**免费使用、功能完整，封顶 v1.7.14**，可长期作为免费版使用；微软商店版继续更新到 **v1.7.20**，并支持静默自动更新与商店签名。两版功能都无锁，差异只在版本新旧与更新方式。
-> - **⬇️ GitHub 社区版（免费，v1.7.14）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
+> - **两个渠道，两条更新线**：两个渠道**都没有功能锁**，声音与曲库能力完全一致。社区版 **v1.7.27** 免费、手动更新；商店版 **v1.7.30**，多出**静默自动更新、商店签名认证、一键安装**，¥19 买断支持独立开发。
+> - **⬇️ GitHub 社区版（免费，v1.7.27）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
 > - **🛒 微软商店版（¥19 买断）**：支持**静默自动更新**、商店签名认证、一键安装。**如果你觉得 LePlayer 好用，欢迎前往微软商店购买正版——这是对独立开发者最直接的支持。**
 > - **💬 交流群**：QQ 群 **859684728**（小红书主页同名群聊入口同步开放）——反馈问题、提需求、抢先体验新版本。
-> - **📌 版本封顶**：GitHub 社区版公开安装包停在 **v1.7.14**；v1.7.15 起以微软商店为主要发布渠道（1.7.19 另有社区 EXE 包，走爱发电渠道分发，内含赞赏与鸣谢）。
-> - **🛒 商店更新动态**：1.7.19 已过审在售；商店版 **v1.7.20** 已出包（野生坏文件容错：尾部静音平滑收尾、中段坏帧跳 1 秒续读、同位置反复卡死自动熔断切歌、曲尾判定不再看标签时长、时长修正让进度条收满）；提交后商店自动推送。
+> - **📌 当前版本**：商店版 **v1.7.30**（重复歌曲清理后升级不再复活、查重「忽略此组」、语种归类建议批量多选、应用内一键商店更新，另加持久化守卫防状态回滚）；社区版 **v1.7.27**（True Bit-perfect 直通、独占音量修复、全局撤销 Ctrl+Z、一键体检报告、导出中心与「打开位置」）。两版设置与曲库格式一致，覆盖安装原地保留。
+> - **🛒 商店更新动态**：**1.7.29 已过审在售**；**1.7.30** 已出最终包、待提交（WACK 补跑后上传），过审后由商店自动推送更新；商店版检测到新版可直接点「立即更新」交给商店后台下载安装。
+> - **📌 版本规则**：社区版**跟随商店版的前一个版本**（商店 30 在架/提交 → 社区 27）。社区版拿到的是完整的上一代功能；**仅针对 MSIX 打包容器的问题修复只进商店版**——例如 1.7.27 修的「打开位置在容器内会起异常 explorer 实例」，普通 EXE 安装不存在这个场景，社区版同功能正常。
 >
-> Both channels ship a **full feature set with no feature locks**, but their **versions advance on separate lines**. The GitHub community edition is free and capped at **v1.7.14** (manual updates only); the Microsoft Store edition continues to **v1.7.20** (¥19 one-time) with silent auto-updates and official certification. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
+> Both channels carry the **same full feature set with no locks**. The GitHub community edition is **v1.7.27** (free, manual updates); the Microsoft Store edition is **v1.7.30** (¥19 one-time) and adds **silent auto-updates, store certification and one-click install**. The community edition intentionally trails the Store by one version: fixes that only affect the MSIX container land in the Store build. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
+>
+> Store edition 1.7.30 highlights: duplicate cleanup now persists across rescans and upgrades, "ignore this group" in the duplicate report, bulk multi-select for language suggestions, and in-app one-click Store update. Community edition 1.7.27 covers true bit-perfect passthrough, exclusive-mode volume fix, global undo, one-click diagnostics and the export center.
 
 ---
 
@@ -136,15 +139,15 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 > 当前仅发布 **Windows x64** 版本，内置运行时，**无需预装 Java 环境**。
 
-### 🛒 方式一：微软商店（¥19 买断，v1.7.20；上架时间以商店页为准）
+### 🛒 方式一：微软商店（¥19 买断，v1.7.30；上架时间以商店页为准）
 
 - 在 Microsoft Store 搜索 **「LePlayer」**，或点击 [商店页面](https://apps.microsoft.com/detail/9PDTB5PT4VR7)
 - 买断制，一次购买永久使用，**静默自动更新**，商店签名认证
 - 支持 Windows 10 2004（build 19041）及以上 / Windows 11
 
-### ⬇️ 方式二：GitHub 社区版（免费，v1.7.14，功能完整）
+### ⬇️ 方式二：GitHub 社区版（免费，v1.7.27，功能完整）
 
-- 下载 [`LePlayer-Setup-1.7.14.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/latest)（约 128 MB）
+- 下载 [`LePlayer-Setup-1.7.27.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/latest)（约 130 MB）
 - **功能完整、无功能锁、无时间限制**；不含静默自动更新，「设置 → 检查更新」会引导回到 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases) 下载新版
 - 历史版本见 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases)
 
@@ -160,14 +163,72 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 ## 🆕 更新日志 / Changelog
 
-### v1.7.20 — 野生坏文件容错（微软商店版）
-- **尾部静音平滑收尾**：解码到曲尾遇到不可恢复的坏帧、且剩余时长在 5 秒内时，引擎不再报错重载，改用静音数据填满剩余缓冲，让这首歌自然播完再顺滑切下一首——用户只会觉得「最后几秒没声音」，不会看到卡一下再突然跳曲
-- **中段坏帧跳读**：曲中遇到坏帧不直接判死，向后跳 1 秒继续解；连续跳满 5 次才算文件不可用，立即熔断切歌，并给一条非阻塞提示「该文件部分损坏，已跳过」
-- **同位置反复卡死熔断**：同一首歌在同一位置第二次撞墙就直接切歌，不再无限「停一下、重载、再撞」，修掉单曲卡死循环占满一整天的情况
-- **曲尾判定去标签依赖**：原来要求播放位置进到「标签时长 − 3 秒」窗口才算播完，标签比实际长时永远进不去（典型差 43ms），表现为声音停住、进度条不动、也不切歌。现改为「解码到 EOF 后位置不再增长」即判完成，不再被标签时长卡住
-- **时长按实测修正**：实际解出来的长度比标签短时，曲尾按物理时长回写总时长，进度条走满再切歌，不再停在 95% 突然跳下一首
-- 本版商店版 **v1.7.20**（1.7.19 已过审在售）；GitHub 社区版仍停在 **v1.7.14**（免费、功能完整）
+### v1.7.30 — 查重复活根治 · 语种建议批量多选 · 一键商店更新（**商店版**）
 
+> 三件日常痛点收口，外加一轮「功能实现但状态没保持」的整类治理。
+
+- **清理过的重复不再复活**：一键清理从「只删库记录」改为**封禁隔离**——行级封禁标记随行保留，升级/重扫的 upsert 不覆盖，重复检测 SQL 本身过滤封禁行；同时把 `ignored_files` 内容哈希忽略表真正接进扫描管线（路径级闸门 + 哈希兜底 + 解封清名单），文件改名/移动也拦得住
+- **查重「忽略此组」**：看过并决定保留的重复（Live / Remix 各留一份），组指纹（归一化歌名+歌手+成员路径 SHA-256）持久化，组内容不变不再提醒、成员变化自动重新提示；摘要行显示已忽略组数，可一键恢复
+- **语种归类建议批量多选**：Ctrl 点选 / Shift 区间选（跨置信度分节）/ 全选与清空，几百组建议不再逐组点击
+- **应用内一键商店更新**：新增 `update_bridge.dll`（Rust StoreContext 桥），商店版检测到新版本时主按钮变「立即更新」，由微软商店后台下载安装；社区 EXE 非 packaged 进程自动降级回原有落点
+- **持久化守卫门禁**：`PersistenceGuardTest` 钉住「加字段忘接 DataStore」「清理又走删记录」「忽略名单成死代码」三类回退；设置页补「卸载不会删除音乐文件、曲库记录与设置」三语种提示
+- 验证：`desktopTest` 1936/0/3（305 套件）、`scanFixture` 73/0/5、gate 十段全绿；MSIX 158,351,042 B
+
+### v1.7.29 — 曲风引擎合规换代 · 只出候选不写曲风（**商店版**）
+
+- **引擎换代**：YAMNet 4 类换成 **S-SONDO（MIT 许可，2.97M 参数，GTZAN 10 类）**，32kHz log-mel 在 Rust 侧计算；旧 4 类读头与权重从包里删除，加载时校验类数 ≥ 8 且 `input_dim == 960`，退化模型连加载都过不去
+- **只出候选、不改你的标签**：19 首真实曲库体检 top-1 仅 26%，所以本版不承诺自动分曲风——候选只进建议，写不写由你决定；写源保护集合 `USER || local_sono`
+- **曲风页收口**：砍掉 `minMembers` 门槛，电子 / 爵士蓝调 / 古典恢复入口；`URBAN` 拆成 `HIPHOP` + `RNB`，老排序配置就地幂等展开
+- **商业版零 NC 模型入口**：`model_packs.json` → `packs: []`，设置页该分组只显示空态，并由守卫测试钉住
+- 验证：`desktopTest` 全绿、`scanFixture` 全绿、gate 十段全绿
+
+### v1.7.28 — 字段级数据主权 · 曲风定义与溯源（**商店版**）
+
+- **字段级 `field_provenance`**：改过一次歌名不再锁死整首歌的年份与专辑艺术家——所有权按字段记，优先级 USER 100 > NETWORK 60 > SCAN 40 > PLAY 10，低优先级永远覆盖不了高优先级；八条删歌路径同步清孤儿，`editedByUser` 降级为「用户是否碰过」的审计标记且只升不降
+- **曲风策展层**：25 条曲风定义随界面语言显示（中文界面读中文、英文界面读英文），卡片可溯源到定义来源
+- **离线可选模型下载通道**：需要下载权重的模型改为按需下载，商业版默认不预置
+- 验证：`desktopTest` 全绿、gate 十段全绿
+
+### v1.7.27 — True Bit-perfect 补完 · 撤销栈 · 一键体检（**商店版**）
+
+> 1.7.19 之后的第一个上架版本，中间 1.7.20–1.7.26 八个迭代全部并入。
+
+- **直通曲彻底零衰减**：废除"一上车就乘 0.8"的统一余量，直通路径（整数倍率、不重采样）0ms 淡入、样本与文件逐位相同。余量只保留在一处：**共享模式 + 发生重采样 + 非整数直出** —— 那是防削顶的物理必要，不是口径妥协
+- **修掉独占音量推不到 100%**：旧代码用 `exclusiveActive` 这个缓存布尔判"是否整数直出"，独占降级后它与 native 真实模式脱节，音量上限被错误钉住。改为直接读 native 真实模式，缓存只作展示
+- **独占事件驱动 + MMCSS**：`hnsPeriodicity` 必须等于 `hnsBufferDuration`（传 0 会 `AUDCLNT_E_BUFFER_SIZE_ERROR`）；事件驱动全档失败自动回退 push 模型，绝不静默失声
+- **真·双流交叉淡入 / 无锁音频环 / 切采样率消咔哒**：尾部 512 帧余弦衰减到 0 再预填，热切换不再"啪"一声
+- **重采样器重构**：输出与旧实现**逐位相同**（`assertArrayEquals(..., 0.0f)` 锁死），速度 1.07–1.27 倍，`-Dleplayer.resampler=legacy` 可回退
+- **播放态世代守卫（R4）**：`PlaybackTransitionGuard` 以 epoch 作废旧世代回调 + 显式跃迁表 + `publishTransient` 单一发布口，切歌瞬态不再顶掉用户刚选的曲
+- **显示与唤醒自愈（R11）**：2 秒采样 `SM_REMOTESESSION` / 锁屏 / 显示器数量 / 缩放，变化即复用 `RenderRecovery` 重绘；不抢 `WM_POWERBROADCAST`，避免引入新时序缺陷
+- **全局撤销（R12）**：批量标签、单曲标签、文件整理统一入 `UndoStack`，`Ctrl+Z` 回退，输入框聚焦时让位
+- **一键体检报告（R13）**：版本 + 音频诊断 + 脱敏日志打包 zip；脱敏只抹身份（`C:\Users\<名>` → `<USER>`、IP、MAC、邮箱、凭据），**刻意保留媒体路径与曲名**——坏文件与超长路径排查全靠它
+- **导出中心（R15b）**：所有导出统一落 `文档\LePlayer\导出`，类目 `体检报告` / `重复曲目` / `导出的数据`，`<中文主体>-<yyyyMMdd-HHmmss>`，同秒 `-2` 不覆盖
+- **「打开位置」改走 shell32**：`SHParseDisplayName` + `SHOpenFolderAndSelectItems` / `ShellExecuteW("open")`，交给已在跑的桌面 shell。旧实现 `explorer.exe /select` 在 MSIX 容器内会新起身份异常的实例（无主窗口、exit=1），用户侧就是"文件管理器崩了 / 位置不可用"；失败时自动复制路径并提示
+- **界面收口**：父子选中不再"双重绿"（父级弱化、子级独立卡片）；设置行图标槽统一 `20dp×40dp` 且无图标留位；原生 `RadioButton`/`Checkbox` 全部换成 `LeRadioButton`/`LeCheckbox`（守卫禁止回退）；辅助说明收进 `LeInfoBox`；文件夹页与曲库左上角多余数字去掉
+- **路径自愈（R9）**：换盘符/移动曲库，单事务前缀重映射（按段边界，不用 `LIKE`），播放记录与收藏零丢失
+- **设置写盘根治**：非原子替换 + pb 损坏自愈 + 唯一 tmp + 落盘后替换，容器与跨卷不再丢写
+- **空闲节能（R13b）**：`GetLastInputInfo` 1 秒轮询，5–3600 秒可调带迟滞，闲置 0 帧
+- **副作用边界（R17，1.7.27 新增）**：测试禁碰真实桌面/进程/剪贴板/`user.home`；生产代码 `deleteRecursively()` 仅 `BackupService.kt` 白名单；脚本禁对用户目录 `-Recurse -Force`。三个守卫类共 15 例，新增一条必须在 `ExportCenter` 这类单点留注入位
+- 验证：`desktopTest` **1837/0/3（290 套件）**、`scanFixtureTest` 71/0/5、门禁 8 段全绿、WACK PASS（1.7.27.0，10 项 0 FAIL 0 WARN）
+
+### v1.7.21 — True Bit-perfect 与真·交叉淡入（微软商店版）
+- **夺回位精确**：PULL 通路里那个"一上车就乘 0.8"的统一衰减被彻底废除。现在只有「软件音量 < 100%」或「本曲走过重采样」时才做增益计算；满足「无重采样 + 音量 100% + 整数输出（独占 / ASIO）」时，源数据一个 bit 都不改直通进声卡——不乘系数、不软限幅。以前独占和 ASIO 也照乘 0.8，等于整体低了 1.94dB，和 DAC 直通一对比就能听出来
+- **直通曲 0ms 淡入**：直通模式下 180ms 余弦淡入改为 1 样本阶跃，首帧数据完整；软件音量控制模式仍保留短淡入防爆音
+- **真·双流交叉淡入**：原来的"交叉"其实是旧歌降到静音、再起新歌，设 5 秒就白等 5 秒无声。现在两首歌的 PCM 在生产者里同时解、逐样本按等功率加权叠加，再统一送声卡，中间没有静音段；交叉一开始就把队列、进度、封面歌词切到新曲
+- **无锁音频环**：消费端是音频回调、生产端是解码线程，旧实现两边抢同一把锁，一次锁竞争就可能把回调推过 deadline（听感就是"偶发卡一下 / 滋一声"）。现改为原子读写指针的单生产单消费结构，全程无锁、无阻塞、无分配
+- **回调里不再写盘**：每秒一次的水位 `eprintln!` 从音频回调里删掉，改独立监控线程读原子快照、只在真正异常时打印；i16 回退路径的逐样本加锁（每样本 3~5 次）提到循环外
+- **独占更实时**：WASAPI 独占从 `sleep(2ms)` 轮询改为事件驱动（EVENTCALLBACK），缓冲深度按设备最小周期推导；音频线程注册 MMCSS「Pro Audio」，失败退回 TIME_CRITICAL
+- **量化不再截断**：整数写出改为四舍五入 + 范围钳位，修掉旧代码 `(x * 2147483647) as i32` 的截断与下偏（24bit 源的低 8 位、16bit 源的 -1LSB）
+- 验收：新增逐比特守卫测试（输入 PCM 直通后断言 `to_bits` 完全相等）+ 无锁环 40 万样本双线程乱序校验 + 11 条源码红线守卫；全量 1552 例测试 0 失败（3 例跳过）
+- 本版商店版 **v1.7.21**（历史记录：当时社区版停在 v1.7.14）
+### v1.7.20 — 野生坏文件容错（微软商店版）
+- **尾部静音平滑收尾**：文件末尾帧损坏、剩余不到 5 秒时，引擎不再报错重载，而是用静音把余量补齐，让这首歌自然播完再顺滑切下一首。用户听感只是"最后几秒没声音"，不会看到卡顿、重载或突兀切换
+- **中段坏帧跳跃**：曲中遇到坏帧不再直接判死，先向后跳 1 秒继续解码；连续跳满 5 次（约 5 秒都解不出内容）才判定文件不可用，自动切下一首并给一次非阻塞提示「该文件部分损坏，已跳过」
+- **坏文件熔断**：同一首歌在同一位置（±50ms）反复卡死时，不再无限"原位重载"，第二次即判该处音源损坏、直接切歌。修的是实测事故：`Oh Ma Baby.flac` 尾部坏帧卡在 3:48.4，旧版 9.2 秒一轮重播了 1691 次、连转 4 小时 24 分
+- **曲尾判定不再看标签时长**：完成判定改为"EOF 之后位置不再前进"，不再要求"进入曲尾 3 秒内"。旧门与事故点只差 43ms，正是死循环的根因
+- **标签时长降级为参考值**：物理时长明显短于标签时，切歌前先把 UI 总时长改成真实时长，进度条绝不停在 95% 突然切歌
+- 尾部收尾全程静默（不给提示），只有中段坏帧被跳过或文件判死时才提示一次，重播/切歌不重复打扰
+- 本版商店版 **v1.7.20**；GitHub 社区版仍停在 **v1.7.14**（免费、功能完整）
 ### v1.7.19 — 曲目过渡三档 + 播放时钟收口 + 封面样式与安装图标（微软商店版）
 - **曲目过渡三档**：原来「无缝播放」「交叉淡入淡出」是两个独立开关，可以同时打开（界面两个都显示已启用，实际只有淡出生效）。现合并成单一下拉：**无缝播放 / 交叉淡入淡出 / 关闭**，互斥无歧义；升级前两个都开的配置自动落成「交叉淡入淡出」，与原来实际听到的一致
 - **进度不再假跳**：Pull / Push / seek / 起播 / 换端点 / 零接缝交接统一走同一个内容时钟，UI 进度按倍速外推、600ms 封顶，曲尾不再提前写终点（修「声音正常、进度条乱跳 / 突然加速」）
@@ -207,7 +268,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - **音频 / CUE 收口**：PCM→DSD 切歌不再出杂音，DSD 曲尾不越界；48 kHz 去写死；DFF 标签三级兜底；坏 CUE 缺 `INDEX 01` 不再把整轨拆成 0 首
 - **OpenSubsonic / 投送**：远程库浏览与流播放，密码存 Windows 凭据管理器；ASIO ↔ DLNA 自动交接；Signal Path 六段显示实际链路与降级提示
 - 本版仅微软商店更新；GitHub 社区版停在 **v1.7.14**（免费、功能完整）
-### v1.7.14 — 大曲库内存重构 + 曲库查重 + DSD 音量三态（GitHub 社区版免费终版）
+### v1.7.14 — 大曲库内存重构 + 曲库查重 + DSD 音量三态（当时的社区版终版）
 - **30 万首级曲库内存重构**：解析期不再全量驻留歌曲对象、专辑聚合改为流式、增量索引改路径哈希紧凑存储、终态对账改分页 keyset——一次全量重扫的常驻内存 **185 MB → 约 10 MB（-94.6%）**，稳态重扫 **25.0 秒 → 15.9 秒**，首扫峰值 **541 MB → 366 MB**（30 万首合成夹具，非真实 13TB 曲库实测）；无曲库结构变更，**升级不触发全量重扫**
 - **曲库查重（新入口）**：歌曲页工具条 →「查找重复」，按「歌名 + 歌手 + 4 秒时长桶」列疑似重复；**只读报告，不删不合不动文件**，可导出 UTF-8 CSV；1,178 首约 **7 毫秒**出结果（旧实现约 5 秒）
 - **搜索纳入文件路径**：搜索框同时命中文件路径与文件夹名；歌曲页新增随机播放按钮
@@ -217,7 +278,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - **游戏全屏两级判据**：主窗只对**游戏级全屏**让位；取不到进程名、浏览器 F11、桌面 / 开始菜单 / 搜索都不再误藏主窗，Alt+Tab 回来即刻可见
 - **修复批**：首启动选完音乐文件夹即退出的根治（引导不再被异常打断，另加「直接进入」应急入口）；大曲库「发现很多首但曲库 0 首」分片落库修复；艺术家名取色自愈；收件箱右键贴鼠标弹出；MINI 切屏重绘
 - **指纹改手动入口**：不再随扫描自动全库读盘，新增「强制重算全部指纹」；三语（简中 / 繁中 / 英文）各 1,440 key 全部走资源文件
-- **本版是 GitHub 社区版的封顶版本**，安装包在 Releases 公开、免费使用；v1.7.16 起仅在微软商店更新
+- **本版当时是 GitHub 社区版的封顶版本**，安装包在 Releases 公开、免费使用；v1.7.16–v1.7.26 期间仅在微软商店更新；**1.7.27 起社区版改为「跟随商店版前一个版本」**（见下方渠道规则）
 
 ### v1.7.12 — 播放稳定性补丁版（微软商店版）
 - 桌面歌词冷启动点击小锁子无响应（有限重试）
@@ -366,11 +427,20 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 ## 🗺️ Roadmap
 
+- [x] v1.7.30 — 查重复活根治 · 查重「忽略此组」· 语种建议批量多选 · 应用内一键商店更新 · 持久化守卫门禁（**商店版**，待提交）
+- [x] v1.7.29 — 曲风引擎 S-SONDO（MIT）合规换代 · 只出候选不写曲风 · URBAN 拆 HIPHOP/RNB · 商业版零 NC 模型入口（**商店版**）
+- [x] v1.7.28 — 字段级 `field_provenance` 数据主权 · 曲风 25 条定义与溯源 · 离线可选模型下载通道（**商店版**）
+- [x] v1.7.27 — True Bit-perfect 补完 · 独占音量修复 · 播放态世代守卫 · 显示唤醒自愈 · 全局撤销 · 一键体检 · 导出中心 · UI 层级收口（**商店版**）
+- [x] v1.7.24 — 空闲节能休眠 · 媒体库路径自愈 · 整数直出读 native 真实模式 · 设置页图标槽
+- [x] v1.7.23 — R2 持久化底座 · R3 健康三态迟滞 · OutputRoute 单一真相 · UI 令牌与卡片棘轮
+- [x] v1.7.22 — 设置写盘根治（非原子替换 + pb 自愈）· ASIO 失败归因纠偏 · 热切换位置保护
+- [x] v1.7.21 — True Bit-perfect · 真·双流交叉淡入 · 无锁音频环 · 独占事件驱动
+- [x] v1.7.20 — 发布路径闭环 · 音频通路诊断 · gapless soak · 重采样器重构 · 切采样率消咔哒
 - [x] v1.7.19 — 曲目过渡三档 · 播放时钟收口 · 封面方形/圆形 · 单击播放开关 · 更新读商店目录 · MSIX 快捷方式与图标满幅
 - [x] v1.7.18 — 卡顿与冷启动专项（C2 恢复 · 扫描降频与播放期跳过 · 封面缩略图缓存 · 输入法焦点闸门）
 - [x] v1.7.17 — 零接缝切歌四级交接 · 投送显示镜像 · 设备画像与阶梯降级 · 听歌统计 2.0
 - [x] v1.7.16 — DSD 起播静音垫 · ASIO 采样率降级 · WebP 封面 · 拖拽换序（商店版） · 艺术家治理 · 多值曲风 / Focus · 专辑来源文件夹（商店版）
-- [x] v1.7.14 — 大曲库内存重构 · 曲库查重 · DSD 音量三态（GitHub 社区版免费终版）
+- [x] v1.7.14 — 大曲库内存重构 · 曲库查重 · DSD 音量三态（曾为社区版终版）
 - [x] v1.7.9 — 大曲库内存防爆 · 设置页收口 · 搜索框重写 · 快捷键/滚轮补全 · 双渠道分发
 - [x] v1.7.6 — 看门狗自愈安全版（通道拆分降级 · 线程栈 dump · 安全重启 · 首扫延后）
 - [x] v1.7.5 — 音频共存安全版（共享模式不再真建独占流）
