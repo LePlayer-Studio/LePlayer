@@ -439,9 +439,9 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 <li>首次启动会引导你添加音乐文件夹</li>
 </ol>
 <div class="tip"><strong>关于社区版下载：</strong>GitHub Releases 最新版就是 <strong>v1.7.27</strong>（<code>LePlayer-Setup-1.7.27.exe</code>，136 MB），点「Releases 最新版」直接下载；包未签名，首次运行 SmartScreen 提示「更多信息 → 仍要运行」。想要静默自动更新用商店版（1.7.29 在售）。</div>
-<div class="tip"><strong>升级提示：</strong>GitHub 版直接运行新版安装包覆盖安装即可，音乐库、设置、歌单全部保留。<strong>GitHub 社区版跟随商店版更新但会落后若干版本，当前为 v1.7.27（免费、功能完整）；商店版为主渠道，最新 v1.7.30。</strong></div>
+<div class="tip"><strong>升级提示：</strong>GitHub 版直接运行新版安装包覆盖安装即可，音乐库、设置、歌单全部保留。<strong>GitHub 社区版定格在 v1.7.27 封顶（免费、功能完整，不再往后更新）；商店版为主渠道，持续迭代，最新 v1.7.30。</strong>想要新功能和静默自动更新，请用商店版。</div>
 <div class="tip"><strong>商店更新动态：</strong><strong>1.7.29</strong> 已过审在售；<strong>v1.7.30</strong> 已出最终包（重复歌曲清理后升级不再复活 · 查重「忽略此组」· 语种归类建议批量多选 · 应用内一键商店更新 · 持久化守卫），已通过 WACK 认证、待上传商店，过审由商店自动推送。GitHub 社区版当前为 <strong>v1.7.27</strong>。前往 <a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">微软商店</a> 查看。</div>
-<div class="warn" id="store"><strong>微软商店版注意（安装与数据位置）：</strong>商店版（MSIX）<strong>安装位置由微软商店管理，不能自选安装目录</strong>；曲库与设置都写在 <code>%APPDATA%\LePlayer</code>，与 GitHub 版共用同一份，切换渠道不需要重新添加音乐文件夹。GitHub 版（NSIS）安装时可自选安装目录与缓存目录。两个版本功能一致，你的音乐文件始终保留在原处、不会被移动或上传。</div>
+<div class="warn" id="store"><strong>微软商店版注意（安装与数据位置）：</strong>商店版（MSIX）<strong>安装位置由微软商店管理，不能自选安装目录</strong>；曲库与设置都写在 <code>%APPDATA%\LePlayer</code>，与 GitHub 版共用同一份，切换渠道不需要重新添加音乐文件夹。GitHub 版（NSIS）安装时可自选安装目录与缓存目录。两个版本曲库与设置格式一致，你的音乐文件始终保留在原处、不会被移动或上传。</div>
 <h3>单实例保护</h3>
 <p>LePlayer 同时只能运行一个实例。如果已有程序在运行，再次启动会直接退出（不会弹出错误窗口）。</p>
 
@@ -510,6 +510,7 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 </ul>
 <div class="tip"><strong>一句话：</strong>遇到任何歌曲或列表，先试试“右键”和“拖放”——大部分功能都藏在这两个动作里。</div>
 <h3>近期新增（1.7.27 – 1.7.30）</h3>
+<p class="meta" style="font-size:.86rem;color:var(--text-dim);">前六条在 <strong>v1.7.27</strong> 里都有（也就是 GitHub 社区版拿到的全部内容）；标着 1.7.28 / 1.7.29 / 1.7.30 的只在<strong>商店版</strong>——社区版已定格 1.7.27，不再往后更新。</p>
 <ul>
 <li><strong>撤销任何批量操作</strong>：批量改标签、单曲改标签、文件整理都能 <strong>Ctrl + Z</strong> 回退；输入框聚焦时让位给输入，不会误触</li>
 <li><strong>一键体检</strong>：把版本、音频诊断与脱敏日志打成一个 zip，反馈问题直接发；脱敏只抹用户名 / IP / MAC / 邮箱，刻意保留媒体路径与曲名，方便定位坏文件</li>

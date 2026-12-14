@@ -29,15 +29,15 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 
 > ## 📢 双渠道分发 / Distribution
 >
-> - **两个渠道，两条更新线**：两个渠道**都没有功能锁**，社区版是商店版的稍早版本、能力完整。社区版 **v1.7.27** 免费、手动更新；商店版 **1.7.29 在售、1.7.30 已通过 WACK 认证待上传**，多出**静默自动更新、商店签名认证、一键安装**，¥19 买断支持独立开发。
-> - **⬇️ GitHub 社区版（免费，v1.7.27）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
+> - **两个渠道，两条更新线**：两个渠道**都没有功能锁**。社区版**定格在 v1.7.27（封顶版本）**、免费、手动更新；商店版 **1.7.29 在售、1.7.30 已通过 WACK 认证待上传**，持续迭代，多出**静默自动更新、商店签名认证、一键安装**，¥19 买断支持独立开发。
+> - **⬇️ GitHub 社区版（免费，v1.7.27 · 封顶版本）**：[Releases 最新版](https://github.com/LePlayer-Studio/LePlayer/releases/latest) 直接下载安装包，无功能锁、无弹窗；不含静默自动更新——「检查更新」会引导你回到本页下载。
 > - **🛒 微软商店版（¥19 买断）**：支持**静默自动更新**、商店签名认证、一键安装。**如果你觉得 LePlayer 好用，欢迎前往微软商店购买正版——这是对独立开发者最直接的支持。**
 > - **💬 交流群**：QQ 群 **859684728**（小红书主页同名群聊入口同步开放）——反馈问题、提需求、抢先体验新版本。
 > - **📌 当前版本**：商店版 **v1.7.30**（1.7.29 在售，1.7.30 已过 WACK、待上架；重复歌曲清理后升级不再复活、查重「忽略此组」、语种归类建议批量多选、应用内一键商店更新，另加持久化守卫防状态回滚）；社区版 **v1.7.27**（True Bit-perfect 直通、独占音量修复、全局撤销 Ctrl+Z、一键体检报告、导出中心与「打开位置」）。两版设置与曲库格式一致，覆盖安装原地保留。
 > - **🛒 商店更新动态**：**1.7.29 已过审在售**；**1.7.30** 已出最终包并通过 WACK 认证（OVERALL PASS，22 PASS / 2 条既定非阻断 OPTIONAL），待上传商店，过审后由商店自动推送更新；商店版检测到新版可直接点「立即更新」交给商店后台下载安装。
-> - **📌 版本规则**：社区版跟随商店版更新，但会**落后若干版本**——1.7.16–1.7.26 只在商店发布，1.7.27 起重建社区更新线；当前商店 **1.7.30**、社区 **1.7.27**。社区版拿到的是完整能力，**仅针对 MSIX 打包容器的问题修复只进商店版**——例如 1.7.27 修的「打开位置在容器内会起异常 explorer 实例」，普通 EXE 安装不存在这个场景，社区版同功能正常。
+> - **📌 版本规则**：GitHub 社区版**定格在 v1.7.27 封顶**——1.7.28 起的新能力只在商店版发布，社区版不再向后推进，v1.7.27 即最后一个社区版，长期可用、功能完整。商店版持续迭代（当前 **1.7.30**）。**仅针对 MSIX 打包容器的问题修复只进商店版**——例如「打开位置在容器内会起异常 explorer 实例」，普通 EXE 安装不存在这个场景，社区版同功能正常。
 >
-> Both channels carry the **same full feature set with no locks**. The GitHub community edition is **v1.7.27** (free, manual updates); the Microsoft Store edition is **v1.7.30** (¥19 one-time) and adds **silent auto-updates, store certification and one-click install**. The community edition follows the Store but trails it by a few versions: fixes that only affect the MSIX container land in the Store build. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
+> Both channels carry the **same full feature set with no locks**. The GitHub community edition is **frozen at v1.7.27** (the final community build; free, manual updates) — new capabilities from 1.7.28 onward ship only in the Store edition. The Microsoft Store edition is **v1.7.30** (¥19 one-time) and adds **silent auto-updates, store certification and one-click install**. Fixes that only affect the MSIX container land in the Store build. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
 >
 > Store edition 1.7.30 highlights: duplicate cleanup now persists across rescans and upgrades, "ignore this group" in the duplicate report, bulk multi-select for language suggestions, and in-app one-click Store update. Community edition 1.7.27 covers true bit-perfect passthrough, exclusive-mode volume fix, global undo, one-click diagnostics and the export center.
 
@@ -150,7 +150,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - 买断制，一次购买永久使用，**静默自动更新**，商店签名认证
 - 支持 Windows 10 2004（build 19041）及以上 / Windows 11
 
-### ⬇️ 方式二：GitHub 社区版（免费，v1.7.27，功能完整）
+### ⬇️ 方式二：GitHub 社区版（免费，v1.7.27 · 封顶版本，功能完整）
 
 - 下载 [`LePlayer-Setup-1.7.27.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/download/v1.7.27/LePlayer-Setup-1.7.27.exe)（136,068,603 B）
 - 注：Releases 最新版即 **v1.7.27**，`releases/latest` 已指向本版，点开直接下载；包未签名，首次运行 SmartScreen 提示「更多信息 → 仍要运行」。
@@ -195,7 +195,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - **离线可选模型下载通道**：需要下载权重的模型改为按需下载，商业版默认不预置
 - 验证：`desktopTest` 全绿、gate 十段全绿
 
-### v1.7.27 — True Bit-perfect 补完 · 撤销栈 · 一键体检（**商店版**）
+### v1.7.27 — True Bit-perfect 补完 · 撤销栈 · 一键体检（**商店版 + GitHub 社区版封顶版本**）
 
 > 1.7.19 之后的第一个上架版本，中间 1.7.20–1.7.26 八个迭代全部并入。
 
@@ -284,7 +284,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - **游戏全屏两级判据**：主窗只对**游戏级全屏**让位；取不到进程名、浏览器 F11、桌面 / 开始菜单 / 搜索都不再误藏主窗，Alt+Tab 回来即刻可见
 - **修复批**：首启动选完音乐文件夹即退出的根治（引导不再被异常打断，另加「直接进入」应急入口）；大曲库「发现很多首但曲库 0 首」分片落库修复；艺术家名取色自愈；收件箱右键贴鼠标弹出；MINI 切屏重绘
 - **指纹改手动入口**：不再随扫描自动全库读盘，新增「强制重算全部指纹」；三语（简中 / 繁中 / 英文）各 1,440 key 全部走资源文件
-- **本版当时是 GitHub 社区版的封顶版本**，安装包在 Releases 公开、免费使用；v1.7.16–v1.7.26 期间仅在微软商店更新；**1.7.27 起重建社区更新线，跟随商店版更新（会落后若干版本）**（见下方渠道规则）
+- **本版当时是 GitHub 社区版的封顶版本**，安装包在 Releases 公开、免费使用；v1.7.16–v1.7.26 期间仅在微软商店更新；**后续社区版由 v1.7.27 接续并定格为新的封顶版本**（见上方渠道规则）
 
 ### v1.7.12 — 播放稳定性补丁版（微软商店版）
 - 桌面歌词冷启动点击小锁子无响应（有限重试）
@@ -436,7 +436,7 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 - [x] v1.7.30 — 查重复活根治 · 查重「忽略此组」· 语种建议批量多选 · 应用内一键商店更新 · 持久化守卫门禁（**商店版**，WACK PASS、待上传商店）
 - [x] v1.7.29 — 曲风引擎 S-SONDO（MIT）合规换代 · 只出候选不写曲风 · URBAN 拆 HIPHOP/RNB · 商业版零 NC 模型入口（**商店版**）
 - [x] v1.7.28 — 字段级 `field_provenance` 数据主权 · 曲风 25 条定义与溯源 · 离线可选模型下载通道（**商店版**）
-- [x] v1.7.27 — True Bit-perfect 补完 · 独占音量修复 · 播放态世代守卫 · 显示唤醒自愈 · 全局撤销 · 一键体检 · 导出中心 · UI 层级收口（**商店版**）
+- [x] v1.7.27 — True Bit-perfect 补完 · 独占音量修复 · 播放态世代守卫 · 显示唤醒自愈 · 全局撤销 · 一键体检 · 导出中心 · UI 层级收口（**商店版 + GitHub 社区版封顶版本**，Release 已发布）
 - [x] v1.7.24 — 空闲节能休眠 · 媒体库路径自愈 · 整数直出读 native 真实模式 · 设置页图标槽
 - [x] v1.7.23 — R2 持久化底座 · R3 健康三态迟滞 · OutputRoute 单一真相 · UI 令牌与卡片棘轮
 - [x] v1.7.22 — 设置写盘根治（非原子替换 + pb 自愈）· ASIO 失败归因纠偏 · 热切换位置保护
