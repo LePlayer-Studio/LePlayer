@@ -433,15 +433,15 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 </ol>
 <h3>方式二：GitHub 安装包（v1.7.27，免费使用版）</h3>
 <ol>
-<li>下载 <a href="https://github.com/LePlayer-Studio/LePlayer/releases/download/v1.7.27/LePlayer-Setup-1.7.27.exe"><code>LePlayer-Setup-1.7.27.exe</code></a>（约 130 MB）</li>
+<li>下载 <a href="https://github.com/LePlayer-Studio/LePlayer/releases/download/v1.7.27/LePlayer-Setup-1.7.27.exe"><code>LePlayer-Setup-1.7.27.exe</code></a>（136 MB）</li>
 <li>右键安装包 → <strong>以管理员身份运行</strong>（安装到 Program Files 需要权限）</li>
 <li>选择安装路径与缓存目录，跟随向导完成</li>
 <li>首次启动会引导你添加音乐文件夹</li>
 </ol>
 <div class="tip"><strong>关于社区版下载：</strong>GitHub Releases 最新版就是 <strong>v1.7.27</strong>（<code>LePlayer-Setup-1.7.27.exe</code>，136 MB），点「Releases 最新版」直接下载；包未签名，首次运行 SmartScreen 提示「更多信息 → 仍要运行」。想要静默自动更新用商店版（1.7.29 在售）。</div>
 <div class="tip"><strong>升级提示：</strong>GitHub 版直接运行新版安装包覆盖安装即可，音乐库、设置、歌单全部保留。<strong>GitHub 社区版定格在 v1.7.27 封顶（免费、功能完整，不再往后更新）；商店版为主渠道，持续迭代，最新 v1.7.30。</strong>想要新功能和静默自动更新，请用商店版。</div>
-<div class="tip"><strong>商店更新动态：</strong><strong>1.7.29</strong> 已过审在售；<strong>v1.7.30</strong> 已出最终包（重复歌曲清理后升级不再复活 · 查重「忽略此组」· 语种归类建议批量多选 · 应用内一键商店更新 · 持久化守卫），已通过 WACK 认证、待上传商店，过审由商店自动推送。GitHub 社区版当前为 <strong>v1.7.27</strong>。前往 <a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">微软商店</a> 查看。</div>
-<div class="warn" id="store"><strong>微软商店版注意（安装与数据位置）：</strong>商店版（MSIX）<strong>安装位置由微软商店管理，不能自选安装目录</strong>；曲库与设置都写在 <code>%APPDATA%\LePlayer</code>，与 GitHub 版共用同一份，切换渠道不需要重新添加音乐文件夹。GitHub 版（NSIS）安装时可自选安装目录与缓存目录。两个版本曲库与设置格式一致，你的音乐文件始终保留在原处、不会被移动或上传。</div>
+<div class="tip"><strong>商店更新动态：</strong><strong>1.7.29</strong> 已过审在售；<strong>v1.7.30</strong> 已出最终包（重复歌曲清理后升级不再复活 · 查重「忽略此组」· 语种归类建议批量多选 · 应用内一键商店更新），已通过商店认证、待上传，过审由商店自动推送。GitHub 社区版当前为 <strong>v1.7.27</strong>。前往 <a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">微软商店</a> 查看。</div>
+<div class="warn" id="store"><strong>微软商店版注意（安装与数据位置）：</strong>商店版<strong>安装位置由微软商店管理，不能自选安装目录</strong>；曲库与设置都放在同一个用户数据目录，与 GitHub 版共用同一份，切换渠道不需要重新添加音乐文件夹。GitHub 版安装时可自选安装目录与缓存目录。两个版本曲库与设置格式一致，你的音乐文件始终保留在原处、不会被移动或上传。</div>
 <h3>单实例保护</h3>
 <p>LePlayer 同时只能运行一个实例。如果已有程序在运行，再次启动会直接退出（不会弹出错误窗口）。</p>
 
@@ -516,8 +516,8 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 <li><strong>一键体检</strong>：把版本、音频诊断与脱敏日志打成一个 zip，反馈问题直接发；脱敏只抹用户名 / IP / MAC / 邮箱，刻意保留媒体路径与曲名，方便定位坏文件</li>
 <li><strong>导出中心</strong>：所有导出统一落在「文档\LePlayer\导出」，按体检报告 / 重复曲目 / 导出的数据分目，文件名带时间戳，同秒导出不会互相覆盖</li>
 <li><strong>空闲节能</strong>：设置里可调 5–3600 秒，闲置后画面降到 0 帧省电，动一下鼠标立刻恢复，不影响后台播放</li>
-<li><strong>换盘 / 移动曲库自动自愈</strong>：整盘换盘符或把曲库搬到新位置，播放记录与收藏不丢，按路径段单事务重映射</li>
-<li><strong>改歌名不再冻结整首歌</strong>：改过一次标题后，年份、专辑艺术家等缺失字段仍会被补全（1.7.28 字段级所有权）</li>
+<li><strong>换盘 / 移动曲库自动自愈</strong>：整盘换盘符或把曲库搬到新位置，播放记录与收藏不丢，不用重新导入</li>
+<li><strong>改歌名不再冻结整首歌</strong>：改过一次标题后，年份、专辑艺术家等还是空的项仍会被补全，你手填的不会被覆盖（1.7.28）</li>
 <li><strong>曲风卡片可溯源</strong>：每个曲风背后有 25 条定义之一作解释，中文界面读中文、英文界面读英文（1.7.28）</li>
 <li><strong>曲风识别只给建议</strong>：识别结果只进建议，绝不擅自改你的标签（1.7.29）</li>
 <li><strong>查重「忽略此组」</strong>：决定保留的重复点一次忽略就不再提醒，组内文件变化才会重新出现；一键清理过的副本升级或重扫后也不会复活（1.7.30）</li>
@@ -548,7 +548,7 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 <table>
 <tr><th>后端</th><th>说明</th><th>适用场景</th></tr>
 <tr><td>WASAPI 共享</td><td>系统混音，可与其他应用同时发声</td><td>日常听歌、边工作边听</td></tr>
-<tr><td>WASAPI 独占</td><td>直通 DAC，bit-perfect 位完美</td><td>专注聆听、HiFi 发烧</td></tr>
+<tr><td>WASAPI 独占</td><td>直通解码器，文件原样输出</td><td>专注聆听、HiFi 发烧</td></tr>
 <tr><td>ASIO</td><td>专业低延迟，按歌曲源采样率输出</td><td>专业音频、低延迟</td></tr>
 </table>
 <h3>热切换</h3>
@@ -558,7 +558,7 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 </ul>
 <h3>采样率自适应</h3>
 <ul>
-<li>Kaiser 窗高质量重采样，自动匹配设备格式（如 24bit / 192kHz）</li>
+<li>设备确实不支持原文件格式时，用高精度算法转换，自动匹配设备能力（如 24bit / 192kHz），听感不刺不糊</li>
 <li>源采样率与设备一致时跳过重采样，零音质损失</li>
 </ul>
 <div class="warn"><strong>注意：</strong>独占模式下音量由系统音量控制（应用内音量滑块无效），这是 WASAPI 独占的正常行为；ASIO 按每首歌源采样率打开，实现位完美输出。若 DAC 驱动拒绝某个采样率，会自动降级到同设备的 WASAPI 继续播放并给出提示，不会硬送数导致变速或音高偏移。</div>
@@ -655,7 +655,7 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 <h3>播放</h3>
 <table>
 <tr><th>选项</th><th>说明</th></tr>
-<tr><td>WASAPI 独占模式</td><td>开启 bit-perfect 输出，推荐 HiFi 用户</td></tr>
+<tr><td>WASAPI 独占模式</td><td>开启文件原样输出，推荐 HiFi 用户</td></tr>
 <tr><td>采样率自适应</td><td>自动匹配设备采样率，源率直出</td></tr>
 <tr><td>退出时播放完成后关闭</td><td>关闭时等待当前歌曲播完再退出</td></tr>
 </table>
@@ -738,7 +738,7 @@ h2 { font-size:1.1em; letter-spacing:.1em; margin-top:56px; }
 <h3>Q: 支持哪些格式？</h3>
 <p>A: MP3 / FLAC / WAV / AAC / OGG / OGA / OPUS / M4A / M4B / WMA / APE / ALAC，以及 ASIO 下的原生 DSD（DSF / DFF）/ DoP。</p>
 <h3>Q: 微软商店版和 GitHub 版有什么区别？</h3>
-<p>A: 功能一致。商店版为买断制、由商店自动更新，安装位置由商店托管（不能自选安装目录）；两个渠道的曲库与设置都在 <code>%APPDATA%\LePlayer</code>，切换渠道不需要重新添加音乐文件夹。GitHub 的 v1.7.27 社区版免费、安装时可自选安装与缓存目录，跟随商店版更新（会落后若干版本）。</p>
+<p>A: 功能一致。商店版为买断制、由商店自动更新，安装位置由商店托管（不能自选安装目录）；两个渠道的曲库与设置共用同一份，切换渠道不需要重新添加音乐文件夹。GitHub 的 v1.7.27 社区版免费、安装时可自选安装与缓存目录，但已定格为最后一个社区版，后续新功能只在商店版发布。</p>
 <h3>Q: 商店里搜不到 LePlayer？</h3>
 <p>A: 应用已在微软商店上架，可直接打开<a href="https://apps.microsoft.com/detail/9PDTB5PT4VR7">商店页面</a>；若搜不到，多为系统区域或商店缓存问题，重启商店后再搜，或直接用上面的链接安装。</p>
 <h3>Q: 误删了歌曲怎么办？</h3>
