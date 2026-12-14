@@ -15,7 +15,7 @@
 ![GitHub 社区版](https://img.shields.io/badge/GitHub%20社区版-v1.7.27-success)
 ![商店版](https://img.shields.io/badge/商店版-v1.7.30-orange)
 
-[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.27（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728 · [🌐 产品主页](https://leplayer-studio.github.io/LePlayer/) · [使用指南](https://leplayer-studio.github.io/LePlayer/guide.html)
+[🛒 微软商店（¥19 买断）](https://apps.microsoft.com/detail/9PDTB5PT4VR7) · [⬇️ GitHub 社区版 v1.7.27（免费）](https://github.com/LePlayer-Studio/LePlayer/releases/latest) · 💬 交流群：QQ 859684728
 
 **LePlayer 的本地全功能完全免费。如果您觉得它好用，欢迎前往微软商店（¥19）购买官方版，这不仅能获得一键静默更新，也是支持独立开发者继续维护的最大动力。**
 
