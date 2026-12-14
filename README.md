@@ -152,8 +152,8 @@ Kotlin 与 Rust 各展所长——UI 用 Kotlin 快速迭代，音频链路用 R
 
 ### ⬇️ 方式二：GitHub 社区版（免费，v1.7.27，功能完整）
 
-- 下载 [`LePlayer-Setup-1.7.27.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/latest)（约 130 MB）
-- 注：GitHub Releases 目前公开的最新包仍是 **v1.7.14**，v1.7.27 社区包待发布；若 Releases 里还没有 1.7.27，可先用 1.7.14 或改用商店版（1.7.29 在售）。
+- 下载 [`LePlayer-Setup-1.7.27.exe`](https://github.com/LePlayer-Studio/LePlayer/releases/download/v1.7.27/LePlayer-Setup-1.7.27.exe)（136,068,603 B）
+- 注：Releases 最新版即 **v1.7.27**，`releases/latest` 已指向本版，点开直接下载；包未签名，首次运行 SmartScreen 提示「更多信息 → 仍要运行」。
 - **功能完整、无功能锁、无时间限制**；不含静默自动更新，「设置 → 检查更新」会引导回到 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases) 下载新版
 - 历史版本见 [Releases](https://github.com/LePlayer-Studio/LePlayer/releases)
 
