@@ -34,7 +34,7 @@ Kotlin × Rust 双引擎 · WASAPI 共享 / 独占 / ASIO 三后端 · 源率直
 > - **🛒 微软商店版（¥19 买断）**：支持**静默自动更新**、商店签名认证、一键安装。**如果你觉得 LePlayer 好用，欢迎前往微软商店购买正版——这是对独立开发者最直接的支持。**
 > - **💬 交流群**：QQ 群 **859684728**（小红书主页同名群聊入口同步开放）——反馈问题、提需求、抢先体验新版本。
 > - **📌 当前版本**：商店版 **v1.7.30**（重复歌曲清理后升级不再复活、查重「忽略此组」、语种归类建议批量多选、应用内一键商店更新，另加持久化守卫防状态回滚）；社区版 **v1.7.27**（True Bit-perfect 直通、独占音量修复、全局撤销 Ctrl+Z、一键体检报告、导出中心与「打开位置」）。两版设置与曲库格式一致，覆盖安装原地保留。
-> - **🛒 商店更新动态**：**1.7.29 已过审在售**；**1.7.30** 已出最终包、待提交（WACK 补跑后上传），过审后由商店自动推送更新；商店版检测到新版可直接点「立即更新」交给商店后台下载安装。
+> - **🛒 商店更新动态**：**1.7.29 已过审在售**；**1.7.30** 已出最终包并通过 WACK 认证（OVERALL PASS，22 PASS / 2 条既定非阻断 OPTIONAL），待上传商店，过审后由商店自动推送更新；商店版检测到新版可直接点「立即更新」交给商店后台下载安装。
 > - **📌 版本规则**：社区版**跟随商店版的前一个版本**（商店 30 在架/提交 → 社区 27）。社区版拿到的是完整的上一代功能；**仅针对 MSIX 打包容器的问题修复只进商店版**——例如 1.7.27 修的「打开位置在容器内会起异常 explorer 实例」，普通 EXE 安装不存在这个场景，社区版同功能正常。
 >
 > Both channels carry the **same full feature set with no locks**. The GitHub community edition is **v1.7.27** (free, manual updates); the Microsoft Store edition is **v1.7.30** (¥19 one-time) and adds **silent auto-updates, store certification and one-click install**. The community edition intentionally trails the Store by one version: fixes that only affect the MSIX container land in the Store build. If you like LePlayer, buying the Store edition is the best way to support an independent developer.
